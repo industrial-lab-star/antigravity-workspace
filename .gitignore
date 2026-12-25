@@ -1,0 +1,25 @@
+# Ignore everything in the home directory by default so caches, tokens,
+# and OS dotfiles are never committed accidentally.
+/*
+
+# Explicitly allow workspace setup & config files
+!.gitignore
+!AGENTS.md
+!SKILLS.md
+!.coderabbit.yaml
+!README.md
+
+# Keep workspace AI config, rules, plugins, and skills
+!.agents/
+.agents/.gsd-staging/
+.agents/gsd-install-state.json
+.agents/settings.json
+.agents/mcp_config.json
+.agents/hooks/
+.agents/**/node_modules/
+
+# Never commit secrets or environment files
+.env
+.env.*
+*.pem
+*.key
