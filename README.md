@@ -8,3 +8,7 @@ Configured with a disciplined AI coding workflow:
 4. **CodeRabbit** (`.coderabbit.yaml`, `.agents/skills/coderabbit-*`) — Automated AI code review for pull requests and local diffs.
 
 See [AGENTS.md](./AGENTS.md) for the active workspace rules.
+
+## Verifying CodeRabbit
+
+Open a pull request against `main` to confirm CodeRabbit posts a review summary and inline feedback using [`.coderabbit.yaml`](./.coderabbit.yaml). On public repos with fewer than 10 stars, comment `@coderabbitai review` if a review does not start automatically.
